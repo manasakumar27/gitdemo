@@ -1,0 +1,6 @@
+class product
+{
+int x=10;
+void f1()
+{
+}
